@@ -1,4 +1,3 @@
-* Welcome to the shoppingbag wiki!
 * heroku login -i
 * heroku create
 * root@goorm:/workspace/wdb/ShoppingBag(master)# git remote -v
